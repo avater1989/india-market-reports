@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-11-27T23:33:16.150Z",
+  "generatedAt": "2026-11-28T23:34:32.107Z",
   "windowDays": 14,
   "daily": {
     "india": {
       "days": [
         [
-          "2026-11-15",
-          0
-        ],
-        [
           "2026-11-16",
           1
         ],
@@ -59,20 +55,20 @@
         [
           "2026-11-28",
           0
+        ],
+        [
+          "2026-11-29",
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-11-24",
-        "text": "Govt defends ₹11,000 cr customs duty dem"
+        "date": "2026-11-29",
+        "text": "Impact Of GST Rate Changes On The Automo"
       }
     },
     "mexico": {
       "days": [
         [
-          "2026-11-15",
-          0
-        ],
-        [
           "2026-11-16",
           2
         ],
@@ -123,6 +119,10 @@
         [
           "2026-11-28",
           2
+        ],
+        [
+          "2026-11-29",
+          0
         ]
       ],
       "latestNote": {
@@ -150,6 +150,7 @@
     "daily-brief-2026-11-26.html": "2026-11-26",
     "daily-brief-2026-11-27.html": "2026-11-27",
     "daily-brief-2026-11-28.html": "2026-11-28",
+    "daily-brief-2026-11-29.html": "2026-11-29",
     "health-latest.html": "2026-11-28",
     "india-competitor-full-analysis.html": "2026-11-19",
     "india-monthly-preview.html": "2026-11-19",
