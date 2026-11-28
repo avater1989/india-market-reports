@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:34:32.107Z",
+  "generatedAt": "2026-11-28T23:35:42.171Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-11-29",
-          0
+          2
         ]
       ],
       "latestNote": {
-        "date": "2026-11-28",
-        "text": "政策/监管：México vuelve a demorar el acuerdo"
+        "date": "2026-11-29",
+        "text": "政策/监管：Aranceles de Estados Unidos trunca"
       }
     }
   },
@@ -151,13 +151,13 @@
     "daily-brief-2026-11-27.html": "2026-11-27",
     "daily-brief-2026-11-28.html": "2026-11-28",
     "daily-brief-2026-11-29.html": "2026-11-29",
-    "health-latest.html": "2026-11-28",
+    "health-latest.html": "2026-11-29",
     "india-competitor-full-analysis.html": "2026-11-19",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-11-28",
+    "monthly-hub.html": "2026-11-29",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-19",
@@ -177,13 +177,13 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-11-28",
-    "checkedAt": "07:33",
+    "snapshot": "2026-11-29",
+    "checkedAt": "07:35",
     "stale": [
       {
         "name": "保有量（近似）",
         "since": "2026-08",
-        "days": 89,
+        "days": 90,
         "fileStale": false
       }
     ]
