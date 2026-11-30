@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-11-29T23:32:59.288Z",
+  "generatedAt": "2026-11-30T23:31:58.776Z",
   "windowDays": 14,
   "daily": {
     "india": {
       "days": [
         [
-          "2026-11-17",
-          0
-        ],
-        [
           "2026-11-18",
           0
         ],
@@ -59,20 +55,20 @@
         [
           "2026-11-30",
           1
+        ],
+        [
+          "2026-12-01",
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-11-30",
-        "text": "India says VW's claim rivals import car "
+        "date": "2026-12-01",
+        "text": "Bombay High Court defers verdict on Skod"
       }
     },
     "mexico": {
       "days": [
         [
-          "2026-11-17",
-          0
-        ],
-        [
           "2026-11-18",
           2
         ],
@@ -123,6 +119,10 @@
         [
           "2026-11-30",
           2
+        ],
+        [
+          "2026-12-01",
+          0
         ]
       ],
       "latestNote": {
@@ -139,7 +139,7 @@
     "competitor-collection-2026-11.html": "2026-11-18",
     "competitor-full-analysis-cand.html": "2026-11-19",
     "competitor-full-analysis-ctl.html": "2026-11-19",
-    "competitor-full-analysis.html": "2026-11-20",
+    "competitor-full-analysis.html": "2026-11-30",
     "daily-brief-2026-11-19.html": "2026-11-19",
     "daily-brief-2026-11-20.html": "2026-11-20",
     "daily-brief-2026-11-21.html": "2026-11-21",
@@ -152,8 +152,9 @@
     "daily-brief-2026-11-28.html": "2026-11-28",
     "daily-brief-2026-11-29.html": "2026-11-29",
     "daily-brief-2026-11-30.html": "2026-11-30",
+    "daily-brief-2026-12-01.html": "2026-12-01",
     "health-latest.html": "2026-11-30",
-    "india-competitor-full-analysis.html": "2026-11-19",
+    "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
@@ -161,19 +162,20 @@
     "monthly-hub.html": "2026-11-30",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
-    "mx-competitor-full-analysis.html": "2026-11-19",
+    "mx-competitor-full-analysis.html": "2026-11-30",
     "mx-monthly-report-2026-10-cand.html": "2026-11-19",
     "mx-monthly-report-2026-10-ctl.html": "2026-11-19",
     "mx-monthly-report-2026-10.html": "2026-11-19",
     "optimization-review-2026-11-12.html": "2026-11-12",
     "optimization-review-2026-11-16.html": "2026-11-16",
     "optimization-review-2026-11-23.html": "2026-11-23",
+    "optimization-review-2026-11-30.html": "2026-11-30",
     "probe-bestseller-expanded.html": "2026-11-12",
     "probe-bestseller.html": "2026-11-12",
     "website-new-products-cand.html": "2026-11-19",
     "website-new-products-ctl.html": "2026-11-19",
     "website-new-products-preview.html": "2026-11-19",
-    "website-new-products.html": "2026-11-23",
+    "website-new-products.html": "2026-11-30",
     "_report-ui-demo.html": "2026-11-19"
   },
   "health": {
