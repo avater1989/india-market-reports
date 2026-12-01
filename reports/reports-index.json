@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:31:40.200Z",
+  "generatedAt": "2026-12-01T23:32:13.134Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-02",
-          0
+          2
         ]
       ],
       "latestNote": {
-        "date": "2026-12-01",
-        "text": "媒体动态：墨西哥2026年新车销量创历史新高，哪些品牌领先（Expansión）"
+        "date": "2026-12-02",
+        "text": "政策/监管：Presume Trump arancel a autos de M"
       }
     }
   },
@@ -154,13 +154,13 @@
     "daily-brief-2026-11-30.html": "2026-11-30",
     "daily-brief-2026-12-01.html": "2026-12-01",
     "daily-brief-2026-12-02.html": "2026-12-02",
-    "health-latest.html": "2026-12-01",
+    "health-latest.html": "2026-12-02",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-01",
+    "monthly-hub.html": "2026-12-02",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -181,19 +181,19 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-01",
+    "snapshot": "2026-12-02",
     "checkedAt": "07:32",
     "stale": [
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 62,
+        "days": 63,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 62,
+        "days": 63,
         "fileStale": false
       }
     ]
