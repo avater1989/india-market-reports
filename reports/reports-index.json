@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:31:50.460Z",
+  "generatedAt": "2026-12-02T23:32:34.957Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-03",
-          0
+          2
         ]
       ],
       "latestNote": {
-        "date": "2026-12-02",
-        "text": "政策/监管：Presume Trump arancel a autos de M"
+        "date": "2026-12-03",
+        "text": "政策/监管：Gobierno amplía un año más decreto"
       }
     }
   },
@@ -155,13 +155,13 @@
     "daily-brief-2026-12-01.html": "2026-12-01",
     "daily-brief-2026-12-02.html": "2026-12-02",
     "daily-brief-2026-12-03.html": "2026-12-03",
-    "health-latest.html": "2026-12-02",
+    "health-latest.html": "2026-12-03",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-02",
+    "monthly-hub.html": "2026-12-03",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -182,19 +182,19 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-02",
+    "snapshot": "2026-12-03",
     "checkedAt": "07:32",
     "stale": [
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 63,
+        "days": 64,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 63,
+        "days": 64,
         "fileStale": false
       }
     ]
