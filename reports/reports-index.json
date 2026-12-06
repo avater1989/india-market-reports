@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:36:39.879Z",
+  "generatedAt": "2026-12-06T23:37:39.708Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-07",
-          0
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-12-06",
-        "text": "政策/监管：México y EU se acercan a un acuerd"
+        "date": "2026-12-07",
+        "text": "媒体动态：墨西哥2026年汽车销量增长4%（El Informador）"
       }
     }
   },
@@ -159,13 +159,13 @@
     "daily-brief-2026-12-05.html": "2026-12-05",
     "daily-brief-2026-12-06.html": "2026-12-06",
     "daily-brief-2026-12-07.html": "2026-12-07",
-    "health-latest.html": "2026-12-06",
+    "health-latest.html": "2026-12-07",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-06",
+    "monthly-hub.html": "2026-12-07",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -186,19 +186,19 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-06",
-    "checkedAt": "14:18",
+    "snapshot": "2026-12-07",
+    "checkedAt": "07:37",
     "stale": [
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 67,
+        "days": 68,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 67,
+        "days": 68,
         "fileStale": false
       }
     ]
