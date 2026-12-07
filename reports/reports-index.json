@@ -1,13 +1,9 @@
 {
-  "generatedAt": "2026-12-06T23:37:39.708Z",
+  "generatedAt": "2026-12-07T23:32:04.298Z",
   "windowDays": 14,
   "daily": {
     "india": {
       "days": [
-        [
-          "2026-11-24",
-          1
-        ],
         [
           "2026-11-25",
           0
@@ -59,19 +55,19 @@
         [
           "2026-12-07",
           0
+        ],
+        [
+          "2026-12-08",
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-12-01",
-        "text": "Bombay High Court defers verdict on Skod"
+        "date": "2026-12-08",
+        "text": "新增 2026-11 零售数据"
       }
     },
     "mexico": {
       "days": [
-        [
-          "2026-11-24",
-          2
-        ],
         [
           "2026-11-25",
           3
@@ -123,6 +119,10 @@
         [
           "2026-12-07",
           1
+        ],
+        [
+          "2026-12-08",
+          0
         ]
       ],
       "latestNote": {
@@ -159,6 +159,7 @@
     "daily-brief-2026-12-05.html": "2026-12-05",
     "daily-brief-2026-12-06.html": "2026-12-06",
     "daily-brief-2026-12-07.html": "2026-12-07",
+    "daily-brief-2026-12-08.html": "2026-12-08",
     "health-latest.html": "2026-12-07",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
@@ -176,12 +177,13 @@
     "optimization-review-2026-11-16.html": "2026-11-16",
     "optimization-review-2026-11-23.html": "2026-11-23",
     "optimization-review-2026-11-30.html": "2026-11-30",
+    "optimization-review-2026-12-07.html": "2026-12-07",
     "probe-bestseller-expanded.html": "2026-11-12",
     "probe-bestseller.html": "2026-11-12",
     "website-new-products-cand.html": "2026-11-19",
     "website-new-products-ctl.html": "2026-11-19",
     "website-new-products-preview.html": "2026-11-19",
-    "website-new-products.html": "2026-11-30",
+    "website-new-products.html": "2026-12-07",
     "_report-ui-demo.html": "2026-11-19"
   },
   "health": {
