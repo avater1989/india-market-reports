@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:31:45.995Z",
+  "generatedAt": "2026-12-09T23:32:23.342Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-10",
-          0
+          2
         ]
       ],
       "latestNote": {
-        "date": "2026-12-08",
-        "text": "政策/监管：México accedió a autorizar una imp"
+        "date": "2026-12-10",
+        "text": "政策/监管：Reducción de aranceles en industri"
       }
     }
   },
@@ -161,13 +161,13 @@
     "daily-brief-2026-12-07.html": "2026-12-07",
     "daily-brief-2026-12-08.html": "2026-12-08",
     "daily-brief-2026-12-10.html": "2026-12-10",
-    "health-latest.html": "2026-12-08",
+    "health-latest.html": "2026-12-10",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-08",
+    "monthly-hub.html": "2026-12-10",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -189,19 +189,19 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-08",
+    "snapshot": "2026-12-10",
     "checkedAt": "07:32",
     "stale": [
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 69,
+        "days": 71,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 69,
+        "days": 71,
         "fileStale": false
       }
     ]
