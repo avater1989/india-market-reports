@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:40:52.873Z",
+  "generatedAt": "2026-12-10T23:48:23.381Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -162,13 +162,13 @@
     "daily-brief-2026-12-08.html": "2026-12-08",
     "daily-brief-2026-12-10.html": "2026-12-10",
     "daily-brief-2026-12-11.html": "2026-12-11",
-    "health-latest.html": "2026-12-10",
+    "health-latest.html": "2026-12-11",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-10",
+    "monthly-hub.html": "2026-12-11",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -190,19 +190,19 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-10",
-    "checkedAt": "07:32",
+    "snapshot": "2026-12-11",
+    "checkedAt": "07:48",
     "stale": [
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 71,
+        "days": 72,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 71,
+        "days": 72,
         "fileStale": false
       }
     ]
