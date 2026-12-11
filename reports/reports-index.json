@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-10T23:48:23.381Z",
+  "generatedAt": "2026-12-11T23:42:36.372Z",
   "windowDays": 14,
   "daily": {
     "india": {
       "days": [
         [
-          "2026-11-28",
-          0
-        ],
-        [
           "2026-11-29",
           1
         ],
@@ -59,20 +55,20 @@
         [
           "2026-12-11",
           1
+        ],
+        [
+          "2026-12-12",
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-12-11",
-        "text": "竞品价格带下移 5.4%"
+        "date": "2026-12-12",
+        "text": "India offers to remove tariffs on select"
       }
     },
     "mexico": {
       "days": [
         [
-          "2026-11-28",
-          2
-        ],
-        [
           "2026-11-29",
           2
         ],
@@ -122,6 +118,10 @@
         ],
         [
           "2026-12-11",
+          0
+        ],
+        [
+          "2026-12-12",
           0
         ]
       ],
@@ -162,6 +162,7 @@
     "daily-brief-2026-12-08.html": "2026-12-08",
     "daily-brief-2026-12-10.html": "2026-12-10",
     "daily-brief-2026-12-11.html": "2026-12-11",
+    "daily-brief-2026-12-12.html": "2026-12-12",
     "health-latest.html": "2026-12-11",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
