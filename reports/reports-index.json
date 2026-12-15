@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:31:39.926Z",
+  "generatedAt": "2026-12-15T23:32:24.036Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-16",
-          0
+          2
         ]
       ],
       "latestNote": {
-        "date": "2026-12-15",
-        "text": "媒体动态：墨西哥中国品牌车未进销量前五，英西有三款（Motorpasión Mé"
+        "date": "2026-12-16",
+        "text": "政策/监管：México negocia bajar tres arancele"
       }
     }
   },
@@ -166,13 +166,13 @@
     "daily-brief-2026-12-13.html": "2026-12-13",
     "daily-brief-2026-12-15.html": "2026-12-15",
     "daily-brief-2026-12-16.html": "2026-12-16",
-    "health-latest.html": "2026-12-15",
+    "health-latest.html": "2026-12-16",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-15",
+    "monthly-hub.html": "2026-12-16",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -194,19 +194,37 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-15",
-    "checkedAt": "07:33",
+    "snapshot": "2026-12-16",
+    "checkedAt": "07:32",
     "stale": [
+      {
+        "name": "车型批发榜",
+        "since": "·",
+        "days": null,
+        "fileStale": true
+      },
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 76,
+        "days": 77,
+        "fileStale": false
+      },
+      {
+        "name": "竞品产品特征",
+        "since": "·",
+        "days": null,
+        "fileStale": true
+      },
+      {
+        "name": "车型榜（CarDekho）",
+        "since": "2026-10",
+        "days": 46,
         "fileStale": false
       },
       {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 76,
+        "days": 77,
         "fileStale": false
       }
     ]
