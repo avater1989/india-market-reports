@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:31:40.338Z",
+  "generatedAt": "2026-12-16T23:32:11.833Z",
   "windowDays": 14,
   "daily": {
     "india": {
@@ -122,12 +122,12 @@
         ],
         [
           "2026-12-17",
-          0
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-12-16",
-        "text": "政策/监管：México negocia bajar tres arancele"
+        "date": "2026-12-17",
+        "text": "政策/监管：EU amenaza con nuevo arancel a Méx"
       }
     }
   },
@@ -167,13 +167,13 @@
     "daily-brief-2026-12-15.html": "2026-12-15",
     "daily-brief-2026-12-16.html": "2026-12-16",
     "daily-brief-2026-12-17.html": "2026-12-17",
-    "health-latest.html": "2026-12-16",
+    "health-latest.html": "2026-12-17",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
     "india-monthly-v3-2026-10-cand.html": "2026-11-19",
     "india-monthly-v3-2026-10-ctl.html": "2026-11-19",
     "india-monthly-v3-2026-10.html": "2026-11-19",
-    "monthly-hub.html": "2026-12-16",
+    "monthly-hub.html": "2026-12-17",
     "mx-competitor-full-analysis-cand.html": "2026-11-19",
     "mx-competitor-full-analysis-ctl.html": "2026-11-19",
     "mx-competitor-full-analysis.html": "2026-11-30",
@@ -195,7 +195,7 @@
   },
   "health": {
     "total": 23,
-    "snapshot": "2026-12-16",
+    "snapshot": "2026-12-17",
     "checkedAt": "07:32",
     "stale": [
       {
@@ -207,7 +207,7 @@
       {
         "name": "上牌（品牌 × 邦）",
         "since": "2026-09",
-        "days": 77,
+        "days": 78,
         "fileStale": false
       },
       {
@@ -217,15 +217,9 @@
         "fileStale": true
       },
       {
-        "name": "车型榜（CarDekho）",
-        "since": "2026-10",
-        "days": 46,
-        "fileStale": false
-      },
-      {
         "name": "保有量（近似）",
         "since": "2026-09",
-        "days": 77,
+        "days": 78,
         "fileStale": false
       }
     ]
