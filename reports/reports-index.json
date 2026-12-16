@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-15T23:32:24.036Z",
+  "generatedAt": "2026-12-16T23:31:40.338Z",
   "windowDays": 14,
   "daily": {
     "india": {
       "days": [
         [
-          "2026-12-03",
-          0
-        ],
-        [
           "2026-12-04",
           0
         ],
@@ -59,20 +55,20 @@
         [
           "2026-12-16",
           1
+        ],
+        [
+          "2026-12-17",
+          1
         ]
       ],
       "latestNote": {
-        "date": "2026-12-16",
-        "text": "Bombay HC Rejects Skoda Auto Volkswagen "
+        "date": "2026-12-17",
+        "text": "Bombay HC Dismisses Skoda Auto Volkswage"
       }
     },
     "mexico": {
       "days": [
         [
-          "2026-12-03",
-          2
-        ],
-        [
           "2026-12-04",
           2
         ],
@@ -123,6 +119,10 @@
         [
           "2026-12-16",
           2
+        ],
+        [
+          "2026-12-17",
+          0
         ]
       ],
       "latestNote": {
@@ -166,6 +166,7 @@
     "daily-brief-2026-12-13.html": "2026-12-13",
     "daily-brief-2026-12-15.html": "2026-12-15",
     "daily-brief-2026-12-16.html": "2026-12-16",
+    "daily-brief-2026-12-17.html": "2026-12-17",
     "health-latest.html": "2026-12-16",
     "india-competitor-full-analysis.html": "2026-11-30",
     "india-monthly-preview.html": "2026-11-19",
